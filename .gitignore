@@ -165,3 +165,6 @@ junit-*.xml
 
 # Pyright type checker
 .pyrightcache/
+
+# Local-only secrets/notes (never commit)
+*.local.md
